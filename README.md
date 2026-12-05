@@ -13,7 +13,7 @@
 | years | role | clients | website |
 |---|---|---|---|
 | 2022 – 2023 | full-stack web developer | Discord x Adobe Inc. | [adobe.com](https://www.adobe.com/) 
-| 2019 – now | bots developer | Art Club, LLC (a Maryland company) | [artclub.life](https://www.artclub.life) |
+| 2019 – now | bots developer | Art Club, LLC | [artclub.life](https://www.artclub.life) |
 | 2018 – now | bots developer, with [Andrew](https://github.com/Moore2021) as co-developer | Annie, a public Discord bot | [annie.gg](https://annie.gg/) |
 
 ## activity
